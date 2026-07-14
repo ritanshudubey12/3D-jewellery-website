@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura | Fine Jewellery for Her</title>
+    <meta name="description" content="Discover elegant, sparkling fine jewellery perfect for any occasion.">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Aura.</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="nav-btn">Shop Now</button>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Elegance in Every Detail</h1>
+                <p>Discover our new collection of delicate pieces, crafted to bring out your inner sparkle. Perfect for the modern girl.</p>
+                <button class="cta-btn">Explore Collection</button>
+            </div>
+            <div class="hero-image" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                <img src="assets/hero_necklace_1784018030543.png" alt="Sparkling diamond necklace on light pink background">
+                <div class="floating-circle blue"></div>
+                <div class="floating-circle pink"></div>
+            </div>
+        </section>
+
+        <section id="collections" class="collections hidden">
+            <div class="section-header">
+                <h2>Our Featured Pieces</h2>
+                <p>Hand-picked favourites curated just for you.</p>
+            </div>
+            
+            <div class="grid">
+                <div class="product-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5">
+                    <div class="product-image">
+                        <img src="assets/rose_gold_bracelet_1784018043583.png" alt="Rose Gold Bracelet">
+                    </div>
+                    <div class="product-info">
+                        <h3>Rose Gold Radiance Bracelet</h3>
+                        <p class="price">$120.00</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5">
+                    <div class="product-image">
+                        <img src="assets/pearl_necklace_1784018112112.png" alt="Classic Pearl Drop Necklace">
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Pearl Drop Necklace</h3>
+                        <p class="price">$150.00</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.5">
+                    <div class="product-image">
+                        <img src="assets/diamond_ring_1784018122437.png" alt="Eternity Diamond Ring">
+                    </div>
+                    <div class="product-info">
+                        <h3>Eternity Diamond Ring</h3>
+                        <p class="price">$200.00</p>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about hidden">
+            <div class="about-image">
+                <div class="image-wrapper" data-tilt data-tilt-max="10">
+                    <img src="assets/hero_necklace_1784018030543.png" alt="Elegant Jewellery">
+                </div>
+            </div>
+            <div class="about-content">
+                <h2>Crafted with Love</h2>
+                <p>At Aura, we believe that jewellery should be an expression of your unique personality. We design delicate, playful, and elegant pieces using soft pastel tones like light pink and sky blue, tailored especially for young women who appreciate subtle luxury.</p>
+                <button class="outline-btn">Read Our Story</button>
+            </div>
+        </section>
+
+        <section id="contact" class="newsletter">
+            <div class="newsletter-content">
+                <h2>Join the Aura Club</h2>
+                <p>Subscribe for exclusive offers, new collection previews, and a sprinkle of daily inspiration.</p>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>Aura.</h2>
+                <p>Bringing sparkle to your everyday life.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">Necklaces</a></li>
+                    <li><a href="#">Bracelets</a></li>
+                    <li><a href="#">Rings</a></li>
+                    <li><a href="#">Earrings</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aura Jewellery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
